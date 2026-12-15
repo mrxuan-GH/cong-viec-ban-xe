@@ -1,6 +1,8 @@
 # Sườn bài đăng Facebook bán xe
 
 ## Thông tin bài đăng
+- Hãng: Hyundai / VinFast
+- Page đăng: Page Hyundai / Page VinFast
 - Mẫu xe:
 - Phiên bản:
 - Mục tiêu bài: báo giá / khuyến mãi / xe sẵn / lái thử / giao xe / kiến thức
@@ -42,6 +44,7 @@ Ví dụ khung: Anh/chị nhắn tin hoặc gọi [số điện thoại công kh
 #Hyundai #VinFast #[TênMẫuXe] #[KhuVực]
 
 ## Checklist trước khi đăng
+- [ ] Đúng Page của hãng, không đăng chéo Hyundai sang Page VinFast hoặc ngược lại
 - [ ] Giá và khuyến mãi còn đúng ngày đăng
 - [ ] Không đăng thông tin nội bộ hoặc giá sàn
 - [ ] Ảnh / video đúng mẫu xe và phiên bản

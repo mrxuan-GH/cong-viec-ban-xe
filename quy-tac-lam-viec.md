@@ -8,6 +8,16 @@
 - Hashtag thường dùng:
 
 ## Lịch đăng bài
+
+Hyundai và VinFast dùng hai Facebook Page riêng, lịch đăng và nội dung tách riêng.
+
+### Page Hyundai
+- Số bài mỗi tuần:
+- Ngày đăng:
+- Giờ đăng:
+- Tỷ lệ nội dung: báo giá / khuyến mãi / kiến thức / giao xe / lái thử
+
+### Page VinFast
 - Số bài mỗi tuần:
 - Ngày đăng:
 - Giờ đăng:

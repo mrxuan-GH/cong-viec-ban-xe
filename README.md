@@ -4,6 +4,8 @@ Công việc bán xe Hyundai - VinFast của Xuân.
 
 Repo này là nơi lưu thông tin nền để Muse hỗ trợ viết bài, tư vấn khách và theo dõi công việc bán xe. Điền thông tin vào các file mẫu, cập nhật khi giá hoặc chính sách thay đổi.
 
+Hyundai và VinFast làm việc trên hai Facebook Page riêng. Không trộn nội dung, bảng giá, lịch đăng hoặc thông tin liên hệ của hai Page với nhau.
+
 ## Cấu trúc
 
 - `thong-tin-ban-hang.md` - thông tin showroom, khu vực bán, liên hệ công khai
